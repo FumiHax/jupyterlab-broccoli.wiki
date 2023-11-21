@@ -29,7 +29,7 @@ npm publish --access public
 ### Class 'RenderedCommon' incorrectly implements interface 'IRenderer' 
     - add ["skipLibCheck": true] to tsconfig.json
 
-**** blocks [#c1ea4e33]
+**** blocks
 <pre>
 BlocklyPy.statementToCode(block, 'Do')
 BlocklyPy.valueToCode
