@@ -1,15 +1,15 @@
 # JupyterLab-Broccoli
-    * Fork of [[JupyterLab-Blockly]]
+Fork of [[JupyterLab-Blockly]]
 
 ### github 
-    - https://github.com/FumiHax/jupyterlab-broccoli
+* https://github.com/FumiHax/jupyterlab-broccoli
 ### PyPI
-    - https://pypi.org/project/jupyterlab-broccoli/
+* https://pypi.org/project/jupyterlab-broccoli/
 ### npm 
-    - https://www.npmjs.com/package/jupyterlab-broccoli
+* https://www.npmjs.com/package/jupyterlab-broccoli
 ## Development of Blocks 
-    - https://github.com/QuantStack/jupyterlab-blockly
-    - https://github.com/wolfv/jupyterlab-blockly
+* https://github.com/QuantStack/jupyterlab-blockly
+* https://github.com/wolfv/jupyterlab-blockly
 ## Upload
 ### PIP (PyPI)
 <pre>
@@ -17,7 +17,7 @@
 python -m build
 twine upload --repository pypi dist/*
 </pre>
-*** NPM
+### NPM
 <pre>
 jlpm build
 cd packages/blockly
@@ -26,10 +26,10 @@ npm publish --access public
 
 ## Trouble Shooting 
 ### jlpm build 
-### Class 'RenderedCommon' incorrectly implements interface 'IRenderer' 
-    - add ["skipLibCheck": true] to tsconfig.json
+#### Class 'RenderedCommon' incorrectly implements interface 'IRenderer' 
+add ["skipLibCheck": true] to tsconfig.json
 
-**** blocks
+#### blocks
 <pre>
 BlocklyPy.statementToCode(block, 'Do')
 BlocklyPy.valueToCode
@@ -40,6 +40,7 @@ BlocklyPy.valueToCode
 'check': 'Array',
 'check': ['String', 'Array']
 </pre>
-- https://developers.google.com/blockly/reference/js/blockly.codegenerator_class.md?hl=ja
-- https://developers.google.com/blockly/reference/js/blockly.block_class.md?hl=ja
+
+* https://developers.google.com/blockly/reference/js/blockly.codegenerator_class.md?hl=ja
+* https://developers.google.com/blockly/reference/js/blockly.block_class.md?hl=ja
 
