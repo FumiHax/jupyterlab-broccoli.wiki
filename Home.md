@@ -1,5 +1,5 @@
 # JupyterLab-Broccoli
-* JupyterLab extension of Blockly
+* JupyterLab extension for Blockly
 * Fork of [JupyterLab-Blockly](https://github.com/QuantStack/jupyterlab-blockly)
 
 ## Applications (github)
