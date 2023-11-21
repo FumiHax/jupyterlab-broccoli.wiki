@@ -1,33 +1,33 @@
-* JupyterLab-Broccoli [#i8286928]
-- Fork of [[JupyterLab-Blockly]]
+# JupyterLab-Broccoli
+    * Fork of [[JupyterLab-Blockly]]
 
-*** github [#weba4f24]
-- https://github.com/FumiHax/jupyterlab-broccoli
-*** PyPI [#z2d36a3c]
-- https://pypi.org/project/jupyterlab-broccoli/
-*** npm [#u70fcf85]
-- https://www.npmjs.com/package/jupyterlab-broccoli
-* Development of Blocks [#x84be942]
-- https://github.com/QuantStack/jupyterlab-blockly
-- https://github.com/wolfv/jupyterlab-blockly
-** Upload [#t18c9a3f]
-*** PIP (PyPI) [#ff51c46c]
+### github 
+    - https://github.com/FumiHax/jupyterlab-broccoli
+### PyPI
+    - https://pypi.org/project/jupyterlab-broccoli/
+### npm 
+    - https://www.npmjs.com/package/jupyterlab-broccoli
+## Development of Blocks 
+    - https://github.com/QuantStack/jupyterlab-blockly
+    - https://github.com/wolfv/jupyterlab-blockly
+## Upload
+### PIP (PyPI)
 <pre>
 \rm -r dist
 python -m build
 twine upload --repository pypi dist/*
 </pre>
-*** NPM [#i154d73c]
+*** NPM
 <pre>
 jlpm build
 cd packages/blockly
 npm publish --access public
 </pre>
 
-** Trouble Shooting [#i8551a0d]
-*** jlpm build [#e00308ac]
-**** Class 'RenderedCommon' incorrectly implements interface 'IRenderer' [#eae3db2f]
-- tsconfig.json に "skipLibCheck": true を追加．
+## Trouble Shooting 
+### jlpm build 
+### Class 'RenderedCommon' incorrectly implements interface 'IRenderer' 
+    - add ["skipLibCheck": true] to tsconfig.json
 
 **** blocks [#c1ea4e33]
 <pre>
