@@ -2,16 +2,16 @@
 * JupyterLab extension of Blockly
 * Fork of [JupyterLab-Blockly](https://github.com/QuantStack/jupyterlab-blockly)
 
-## Applications
+## Applications (github)
 * [JupyterLab-Broccoli-Turtle](https://github.com/FumiHax/jupyterlab-broccoli-turtle)
 * [JupyterLab-Broccoli-Blocks](https://github.com/FumiHax/jupyterlab-broccoli-blocks)
 
-### github 
-* https://github.com/FumiHax/jupyterlab-broccoli
+## Library 
 ### PyPI
 * https://pypi.org/project/jupyterlab-broccoli/
 ### npm 
 * https://www.npmjs.com/package/jupyterlab-broccoli
+
 ## Development of Blocks 
 * https://github.com/QuantStack/jupyterlab-blockly
 * https://github.com/wolfv/jupyterlab-blockly
