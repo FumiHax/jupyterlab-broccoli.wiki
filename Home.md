@@ -1,5 +1,10 @@
 # JupyterLab-Broccoli
-Fork of [[JupyterLab-Blockly]]
+* JupyterLab extension of Blockly
+* Fork of [[JupyterLab-Blockly]]
+
+## Applications
+* [[JupyterLab-Broccoli-Turtle]]
+* [[JupyterLab-Broccoli-Blocks]]
 
 ### github 
 * https://github.com/FumiHax/jupyterlab-broccoli
