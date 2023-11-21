@@ -3,8 +3,8 @@
 * Fork of [[JupyterLab-Blockly]]
 
 ## Applications
-* [[JupyterLab-Broccoli-Turtle]]
-* [[JupyterLab-Broccoli-Blocks]]
+* [[[JupyterLab-Broccoli-Turtle](https://github.com/FumiHax/jupyterlab-broccoli-turtle)]]
+* [[[JupyterLab-Broccoli-Blocks](https://github.com/FumiHax/jupyterlab-broccoli-blocks)]]
 
 ### github 
 * https://github.com/FumiHax/jupyterlab-broccoli
